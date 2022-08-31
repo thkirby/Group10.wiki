@@ -21,7 +21,7 @@ I would like to be able to interact with my friends and family.
 
 **Core Feature**
 
-**Story Points: 6 **
+**Story Points: 6**
 
 **Sub Stories:**
 
