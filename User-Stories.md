@@ -14,11 +14,17 @@ The user wants to be able to create a username and register it in the system usi
 
 # User Story 4 : Like, Comment, and Share
 I would like to be able to interact with my friends and family.
+
 **Priority: High**
+
 **Risk: High**
+
 **Core Feature**
+
 **Story Points: 6 **
+
 **Sub Stories:**
+
 * I should be able to share the status that I see on my timeline.
 * I should be able to like the status that my friends post.
 * I should be able to comment on the status that my friends post.
