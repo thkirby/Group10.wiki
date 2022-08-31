@@ -5,8 +5,8 @@ The user wants to be able to create a username and register it in the system usi
 ## Core Feature
 ## Story Points: 4
 ## Sub Stories:
- *The user wants to be able to provide a name and email address to create a secure account.
- *The user wants to be able to create a strong password for their account with a minimum of 8 characters for better security.
+ * The user wants to be able to provide a name and email address to create a secure account.
+ * The user wants to be able to create a strong password for their account with a minimum of 8 characters for better security.
 
 # User Story 2 : Compose Timeline
 
