@@ -48,7 +48,7 @@ The user wants to be able to add other users as friends to their profile.
  * The user wants to be able to block friend requests from other users.
 
 # User Story 4 : Like, Comment, and Share
-I would like to be able to interact with my friends and family.
+The user would like to be able to interact with my friends and family.
 
 **Priority: High**
 
