@@ -15,6 +15,20 @@ The user wants to be able to create a username and register it in the system usi
  * The user wants to be able to create a strong password for their account with a minimum of 8 characters for better security.
 
 # User Story 2 : Compose Timeline
+The user wants to be able to compose, edit, and post a status on their timeline
+**Priority: High**
+
+**Risk: Low**
+
+**Core Feature**
+
+**Story Points: 5**
+
+**Sub Stories:**
+
+ * The user clicks an add new status button. They then compose a status with a title and press a post button, putting the post on their timeline
+ * The user sees an error in their posted status, presses the edit button, and changes the content of the status
+ * The user presses a delete button on an unwanted post removing that status from their timeline
 
 # User Story 3 : Friend Requests
 The user wants to be able to add other users as friends to their profile.
