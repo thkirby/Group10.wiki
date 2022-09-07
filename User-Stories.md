@@ -27,13 +27,11 @@ The user wants to be able to add other users as friends to their profile.
 
 **Story Points: 3**
 
-**Sub Stories: 
+**Sub Stories:**
 
  * The user wants to be able to send friend requests to other users.
  * The user wants to be able to receive friend requests to other users.
  * The user wants to be able to block friend requests from other users.
-
-**
 
 # User Story 4 : Like, Comment, and Share
 I would like to be able to interact with my friends and family.
