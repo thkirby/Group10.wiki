@@ -19,7 +19,7 @@ The user wants to be able to create a username and register it in the system usi
 # User Story 3 : Friend Requests
 The user wants to be able to add other users as friends to their profile.
 
-**Priority: High**
+**Priority: medium**
 
 **Risk: Medium**
 
