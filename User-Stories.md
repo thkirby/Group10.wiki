@@ -16,6 +16,7 @@ The user wants to be able to create a username and register it in the system usi
 
 # User Story 2 : Compose Timeline
 The user wants to be able to compose, edit, and post a status on their timeline
+
 **Priority: High**
 
 **Risk: Low**
