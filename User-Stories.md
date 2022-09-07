@@ -33,7 +33,7 @@ The user wants to be able to compose, edit, and post a status on their timeline
 # User Story 3 : Friend Requests
 The user wants to be able to add other users as friends to their profile.
 
-**Priority: medium**
+**Priority: Medium**
 
 **Risk: Medium**
 
@@ -60,6 +60,6 @@ I would like to be able to interact with my friends and family.
 
 **Sub Stories:**
 
-* I should be able to share the status that I see on my timeline.
-* I should be able to like the status that my friends post.
-* I should be able to comment on the status that my friends post.
+* The user should be able to share the status that I see on my timeline.
+* The user should be able to like the status that my friends post.
+* The user should be able to comment on the status that my friends post.
