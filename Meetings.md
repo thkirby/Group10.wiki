@@ -6,3 +6,6 @@ Met for 1 hour figuring out github, dividing documentation work, and writing doc
 
 # September 14
 30 minute meeting assigning tasks to members and doing Django tutorials
+
+# September 21
+45 minute meeting-worked on class and sequence diagram, continuous integration, and task breakdown.
