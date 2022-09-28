@@ -48,6 +48,15 @@ The user wants to be able to add other users as friends to their profile.
  * The user wants to be able to receive friend requests to other users.
  * The user wants to be able to block friend requests from other users.
 
+**Task Breakdown**
+
+ * The user presses the follow button.
+ * The ID of the followed user is sent to the database.
+ * Once the database validates the user ID, the followed is added to the follower list.
+ * The users follower page and button is updated
+ * The user presses unfollow and that request is sent to the database and the follower list is updated.
+ * The user presses block and the blocked persons ID is added to a field 
+
 # User Story 4 : Like, Comment, and Share
 The user would like to be able to interact with my friends and family.
 
