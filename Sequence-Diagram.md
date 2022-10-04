@@ -4,6 +4,7 @@
 
 # Friends
 
+![login sequence diagram-Page-3 drawio](https://user-images.githubusercontent.com/112009713/193875151-b6edcb04-6dc5-442e-b391-1c13d401410f.png)
 
 # Timeline
 
