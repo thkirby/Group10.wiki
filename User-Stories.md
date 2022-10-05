@@ -31,6 +31,15 @@ The user wants to be able to compose, edit, and post a status on their timeline
  * The user sees an error in their posted status, presses the edit button, and changes the content of the status
  * The user presses a delete button on an unwanted post removing that status from their timeline
 
+**Task Breakdown:**
+ 
+ *The user presses the add button to add a post.
+ *The compose post functions are called to get the information that the user wants to post.
+ *The users' associated timeline classes are updated.
+ *The user clicks edit on a post.
+ *Some functions in the post class are called to see what information the user would like to change and the respective information is changed.
+ *
+
 # User Story 3 : Friend Requests
 The user wants to be able to add other users as friends to their profile.
 
