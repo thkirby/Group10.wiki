@@ -33,12 +33,12 @@ The user wants to be able to compose, edit, and post a status on their timeline
 
 **Task Breakdown:**
  
- *The user presses the add button to add a post.
- *The compose post functions are called to get the information that the user wants to post.
- *The users' associated timeline classes are updated.
- *The user clicks edit on a post.
- *Some functions in the post class are called to see what information the user would like to change and the respective information is changed.
- *
+ * The user presses the add button to add a post.
+ * The compose post functions are called to get the information that the user wants to post.
+ * The users' associated timeline classes are updated (meaning the user and the user's followers).
+ * The user clicks edit on a post.
+ * Some functions in the post class are called to see what information the user would like to change and the respective information is changed and sent to the class.
+ * The user clicks on a button to open the timeline and a display function is called that displays all relevant posts in the user's timeline class based on their following list.
 
 # User Story 3 : Friend Requests
 The user wants to be able to add other users as friends to their profile.
