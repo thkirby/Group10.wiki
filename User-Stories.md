@@ -23,6 +23,8 @@ The user wants to be able to create a username and register it in the system usi
  * create fields for username, email, password, and password confirmation on registration form
  * check for unique user and email upon creation using database
  * when user clicks sign up button redirect to landing page and alert user that they may now login
+ * upon user signup a user ID is created and added to the database
+ * the username and email are associated with the user ID
  * on landing page when user enters their account information and clicks login page they are redirect to their profile
  * on profile page create an edit profile button that redirects to profile editing form
  * on profile editing form create fields that allow the user to provide more personal information and change their account information
