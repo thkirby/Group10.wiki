@@ -7,8 +7,10 @@
 ![login sequence diagram-Page-3 drawio](https://user-images.githubusercontent.com/112009713/193875151-b6edcb04-6dc5-442e-b391-1c13d401410f.png)
 
 # Timeline
-![Timeline drawio](https://user-images.githubusercontent.com/112009871/194470609-34054154-3e27-4fee-a584-c181c79b7dac.png)
+![Timeline drawio](https://user-images.githubusercontent.com/112009871/194481547-0e5a81c3-6573-4967-a9a2-5bf436ac61de.png)
+
 
 
 # Comment, Like, Share
-![Like_Comment_Share drawio](https://user-images.githubusercontent.com/112009871/194470626-cd5506a5-fdc6-45b3-8fff-9b718f5a02d6.png)
+
+![Like_Comment_Share drawio](https://user-images.githubusercontent.com/112009871/194481540-4914a8a8-ea05-4e7c-a7c8-03941e483a4f.png)
