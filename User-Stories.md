@@ -21,7 +21,9 @@ The user wants to be able to create a username and register it in the system usi
  * provide buttons for login or registration if user needs to create account
  * implement registration and user authentication forms
  * create fields for username, email, password, and password confirmation on registration form
+ * check for proper email, adequate password during sign up
  * check for unique user and email upon creation using database
+ * save form token for POST
  * when user clicks sign up button redirect to landing page and alert user that they may now login
  * upon user signup a user ID is created and added to the database
  * the username and email are associated with the user ID
