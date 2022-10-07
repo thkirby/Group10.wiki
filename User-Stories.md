@@ -57,7 +57,7 @@ The user wants to be able to add other users as friends to their profile.
  * The user wants to be able to receive friend requests to other users.
  * The user wants to be able to block friend requests from other users.
 
-**Task Breakdown**
+**Task Breakdown:**
 
  * The user presses the follow button.
  * The ID of the followed user is sent to the database.
@@ -82,3 +82,20 @@ The user would like to be able to interact with my friends and family.
 * The user should be able to share the status that I see on my timeline.
 * The user should be able to like the status that my friends post.
 * The user should be able to comment on the status that my friends post.
+
+**Task Breakdown:**
+
+* The user presses the like button.
+* The post ID is sent to the database.
+* The Boolean flag for the like value for the post ID in question is reversed.
+* The like button sprite is updated to match the value of the Boolean.
+* The like count count is updated.
+* The user presses the comment button.
+* The post ID is sent to the database.
+* The comment is made and added to the database with the associated post ID.
+* The user presses delete comment to retrieve the comment from the database and have it removed.
+* The user can press edit comment to retrieve the comment from the database to make changes to it.
+* The user presses the share button.
+* The post ID and profile ID are sent to the database and displayed on their timeline.
+* If the user wants to remove the post, they press the remove button.
+* The prompt is sent to the database, where the post ID is pulled and the post is removed.
