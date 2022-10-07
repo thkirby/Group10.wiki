@@ -25,10 +25,10 @@ The user wants to be able to create a username and register it in the system usi
  * when user clicks sign up button redirect to landing page and alert user that they may now login
  * upon user signup a user ID is created and added to the database
  * the username and email are associated with the user ID
- * on landing page when user enters their account information and clicks login page they are redirect to their profile
- * on profile page create an edit profile button that redirects to profile editing form
- * on profile editing form create fields that allow the user to provide more personal information and change their account information
- * on profile page create sections/tabs for posts, about (user), friends, and photos
+ * on landing page, when user enters their account information and clicks log in they are redirected to their profile
+ * on profile page, create an edit profile button that redirects to profile editing form
+ * on profile editing form, create fields that allow the user to provide more personal information and change their account information
+ * on profile page, create sections/tabs for posts, about (user), friends, and photos
 
 # User Story 2 : Compose Timeline
 The user wants to be able to compose, edit, and post a status on their timeline
