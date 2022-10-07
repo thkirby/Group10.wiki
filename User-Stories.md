@@ -14,6 +14,20 @@ The user wants to be able to create a username and register it in the system usi
  * The user wants to be able to provide a name and email address to create a secure account.
  * The user wants to be able to create a strong password for their account with a minimum of 8 characters for better security.
 
+**Task Breakdown:**
+ 
+ * create landing page with login form
+ * create field for username and password on login form
+ * provide buttons for login or registration if user needs to create account
+ * implement registration and user authentication forms
+ * create fields for username, email, password, and password confirmation on registration form
+ * check for unique user and email upon creation using database
+ * when user clicks sign up button redirect to landing page and alert user that they may now login
+ * on landing page when user enters their account information and clicks login page they are redirect to their profile
+ * on profile page create an edit profile button that redirects to profile editing form
+ * on profile editing form create fields that allow the user to provide more personal information and change their account information
+ * on profile page create sections/tabs for posts, about (user), friends, and photos
+
 # User Story 2 : Compose Timeline
 The user wants to be able to compose, edit, and post a status on their timeline
 
