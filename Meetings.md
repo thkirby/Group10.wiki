@@ -9,3 +9,6 @@ Met for 1 hour figuring out github, dividing documentation work, and writing doc
 
 # September 21
 45 minute meeting-worked on class and sequence diagram, continuous integration, and task breakdown.
+
+# September 28th
+Meet for 50 minutes working through sequence diagrams and class diagrams and understanding login and friends code.
