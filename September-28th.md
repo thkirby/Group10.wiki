@@ -1,1 +1,0 @@
-Meet for 50 minutes working through sequence diagrams and class diagrams and understanding login and friends code.
