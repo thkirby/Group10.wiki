@@ -1,0 +1,1 @@
+Met for a little while discussing the completion of sprint 2.
