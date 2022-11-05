@@ -32,6 +32,13 @@ The user wants to be able to create a username and register it in the system usi
  * on profile editing form, create fields that allow the user to provide more personal information and change their account information
  * on profile page, create sections/tabs for posts, about (user), friends, and photos
 
+**Acceptance Testing**
+ Step 1: The user goes to the fakebook web application page
+ Step 2: The user clicks create new account and attempts to create account with invalid username, then invalid email, and password
+ Step 3: The user enters valid information and then proceeds to fail at creating a new account with the same information
+ Step 4: The user fails to login in with invalid information
+ Step 5: The user logs in with correct information and enters the site
+
 # User Story 2 : Compose Timeline
 The user wants to be able to compose, edit, and post a status on their timeline
 
@@ -58,6 +65,12 @@ The user wants to be able to compose, edit, and post a status on their timeline
  * Some functions in the post class are called to see what information the user would like to change and the respective information is changed and sent to the class.
  * The user clicks on a button to open the timeline and a display function is called that displays all relevant posts in the user's timeline class based on their following list.
 
+**Acceptance Testing**
+ Step 1: The user clicks on add post, types in the prompt, and adds the post to their timeline
+ Step 2: Another user who is a friend to the original users looks at their timeline and sees the created post
+ Step 3: The user deletes the post by pressing deleting the post
+ Step 4: The users friends can no longer see the posts on their timeline
+
 # User Story 3 : Friend Requests
 The user wants to be able to add other users as friends to their profile.
 
@@ -83,6 +96,15 @@ The user wants to be able to add other users as friends to their profile.
  * The users follower page and button is updated
  * The user presses unfollow and that request is sent to the database and the follower list is updated.
  * The user presses block and the blocked persons ID is added to a field 
+
+**Acceptance Testing**
+ Step 1: The user clicks on the friend requests button
+ Step 2: They see a friend request sent to them and click accept
+ Step 3: They go to their friends list and sees the profile of the new friend
+ Step 4: The user finds a profile they would like to friend and hit send friend request
+ Step 5: The other user sees the request in their pending friend request and rejects it
+ Step 6: The user sees that the person rejected the friend request.
+
 
 # User Story 4 : Like, Comment, and Share
 The user would like to be able to interact with my friends and family.
@@ -117,3 +139,8 @@ The user would like to be able to interact with my friends and family.
 * The post ID and profile ID are sent to the database and displayed on their timeline.
 * If the user wants to remove the post, they press the remove button.
 * The prompt is sent to the database, where the post ID is pulled and the post is removed.
+
+
+**Acceptance Testing**
+ Step 1: The user likes, comments, and shares a post
+ Step 2: The user cancels those actions
